@@ -1,4 +1,4 @@
-
+easter tap simulator custom Scripts offers the most advanced easter tap simulator Script, with auto-farm and auto-sell. Perfect for dominating any
 
 
 
